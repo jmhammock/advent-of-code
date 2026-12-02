@@ -7,9 +7,14 @@ type day = {
 let days =
   [
     {
-      ident = "day1";
+      ident = "day1_1";
       file_name = "input/day-one.txt";
-      solver = (module Lib.Days.One);
+      solver = (module Lib.Days.One_one);
+    };
+    {
+      ident = "day1_2";
+      file_name = "input/day-one.txt";
+      solver = (module Lib.Days.One_two);
     };
   ]
 
