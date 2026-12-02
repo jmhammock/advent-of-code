@@ -3,10 +3,11 @@
 To run any given day run the following from the y2026
 
 ```bash
-dune exec y2026 <day identifier>
+dune exec y2026 <day_part identifier>
 
 ```
 
 Day identifiers available up to this point are:
 
-- day1
+- day1_1
+- day1_2
