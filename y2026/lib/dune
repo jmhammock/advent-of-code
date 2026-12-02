@@ -1,0 +1,5 @@
+(library
+ (name lib)
+ (libraries stdio))
+
+(include_subdirs qualified)
