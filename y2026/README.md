@@ -11,3 +11,4 @@ Day identifiers available up to this point are:
 
 - day1_1
 - day1_2
+- day2_1

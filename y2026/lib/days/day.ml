@@ -1,3 +1,3 @@
 module type S = sig
-  val solve : string list -> unit
+  val solve : unit -> unit
 end
