@@ -1,3 +1,5 @@
+(* problem at https://adventofcode.com/2026/day/2 *)
+
 module CharMap = Map.Make (Char)
 
 let read () = Util.read_chars "input/day-two.txt"

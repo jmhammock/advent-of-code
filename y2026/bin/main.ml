@@ -5,6 +5,7 @@ let days =
     { ident = "day1_1"; solver = (module Lib.Days.One_one) };
     { ident = "day1_2"; solver = (module Lib.Days.One_two) };
     { ident = "day2_1"; solver = (module Lib.Days.Two_one) };
+    { ident = "day2_2"; solver = (module Lib.Days.Two_two) };
   ]
 
 let () =

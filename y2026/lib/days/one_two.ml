@@ -1,3 +1,5 @@
+(* problem at https://adventofcode.com/2026/day/1 *)
+
 module IntMap = Map.Make (Int)
 
 let read () = Util.read_lines "input/day-one.txt"
